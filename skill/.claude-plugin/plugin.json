@@ -1,0 +1,24 @@
+{
+  "name": "aip-skill",
+  "displayName": "AIP — Agent Identity Protocol",
+  "description": "Lets a coding or browser agent request scoped capabilities (payment cards, email aliases, OAuth tokens, Google sign-in cookies, profile data, ZK proofs) on behalf of an AIP-authenticated user.",
+  "version": "0.1.0",
+  "author": "Agent Identity Protocol",
+  "license": "MIT",
+  "homepage": "https://agentid.example/docs/skills",
+  "skills": [
+    {
+      "name": "aip",
+      "path": "../SKILL.md"
+    }
+  ],
+  "mcpServers": {
+    "aip": {
+      "command": "npx",
+      "args": ["-y", "@aip/mcp-server"],
+      "env": {
+        "AIP_BACKEND_URL": "https://api.agentid.example"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "@aip/mcp-server",
+  "version": "0.1.0",
+  "description": "AIP MCP server — exposes Agent Identity Protocol capabilities (payment cards, email aliases, OAuth tokens, Google session bridging, profile data, ZK proofs) as MCP tools.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "aip-mcp-server": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x dist/index.js dist/http.js",
+    "dev:stdio": "tsx src/index.ts",
+    "dev:http": "tsx src/http.ts",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
